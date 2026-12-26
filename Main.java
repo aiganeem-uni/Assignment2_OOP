@@ -8,7 +8,9 @@ class Main {
         Driver driver= new Driver( "Harry", "GBTE44ANT");
         car.setDriver(aiganeem);
         truck2.setDriver(aiganeem);
+        //one driver for two vehicles
         truck1.setDriver(driver);
+        //no driver for motorcycle
         Vehicle[] vehicles={car, truck1, motorcycle, truck2};
         for (int i =0; i<vehicles.length; i++){
             vehicles[i].startEngine();
