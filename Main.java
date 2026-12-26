@@ -1,21 +1,20 @@
-import java.util.Scanner;
 class Main {
     public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
-        Car car1 = new Car("mazda", 2007, 5, "diesel");
-        Truck trucktor=new Truck("Volvo", 2017, 15, 7);
-        Motorcycle motomoto= new Motorcycle ("Toyota", 2020, true);
+        Car car = new Car("mazda", 2007, 5, "diesel");
+        Truck truck1 =new Truck("Volvo", 2017, 15, 7);
+        Truck truck2=new Truck("Volvo", 2014, 2, 6);
+        Motorcycle motorcycle= new Motorcycle ("Toyota", 2020, true);
         Driver aiganeem = new Driver("Aiganym", "KZ028EKB14");
-        Driver noname= new Driver( "Harry", "GBTE44ANT");
-        car1.setDriver(aiganeem);
-        trucktor.setDriver(noname);
-        Vehicle[] vehicles={car1, trucktor, motomoto};
+        Driver driver= new Driver( "Harry", "GBTE44ANT");
+        car.setDriver(aiganeem);
+        truck2.setDriver(aiganeem);
+        truck1.setDriver(driver);
+        Vehicle[] vehicles={car, truck1, motorcycle, truck2};
         for (int i =0; i<vehicles.length; i++){
             vehicles[i].startEngine();
             vehicles[i].displayInfo();
             vehicles[i].stopEngine();
             System.out.println("-------------");
         }
-        sc.close();
     }
 }
